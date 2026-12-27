@@ -15233,8 +15233,7 @@
         "status": "Finished",
         "airing": "false",
         "studio": "AnimeAGG Dubbers, Studio Ghibli",
-        "producers": "Aniflix, gokuofficialreal
- Toho",
+        "producers": "Aniflix, gokuofficialreal, Toho",
         "total_episodes": 1,
         "pg_rating": "PG-13",
         "sanime": "Spirited Away, Howl's Moving Castle, Children of the Sea, Night on the Galactic Railroad",
